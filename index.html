@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Drive Video Embed</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #f4f4f9; /* Um fundo cinza claro para destacar a caixa do vídeo */
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center; /* Centraliza verticalmente o conteúdo */
+            align-items: center; /* Centraliza horizontalmente o conteúdo */
+        }
+
+        h1 {
+            margin-bottom: 20px;
+            font-size: 28px;
+            color: #333;
+        }
+
+        /* Caixa do vídeo com tamanho controlado */
+        .video-container {
+            width: 90%; /* Ocupa até 90% da largura em ecrãs pequenos (telemóveis) */
+            max-width: 800px; /* Não passa de 800px em ecrãs grandes (computadores) */
+            aspect-ratio: 16 / 9; /* Mantém a proporção padrão de vídeo para não cortar */
+            position: relative;
+
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15); /* Adiciona uma sombra elegante */
+            border-radius: 8px; /* Arredonda os cantos da caixa */
+            overflow: hidden; /* Garante que o vídeo respeita os cantos arredondados */
+        }
+
+        iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Bem vindo ao curso do Política Ilustrativa</h1>
+    
+    <h1>Aula 1</h1>
+    <div class="video-container">
+        <iframe 
+            src="https://drive.google.com/file/d/13C_WsjaVNxGMQYFPQL6g3Q7wVZLHF9nB/preview" 
+            allow="autoplay; fullscreen" 
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <br>
+    <h1>Aula 2</h1>
+
+        <div class="video-container">
+        <iframe 
+            src="https://drive.google.com/file/d/1vZmJiRkZUGxFOHnUSZeqB5F0MPZdjlGx/preview" 
+            allow="autoplay; fullscreen" 
+            allowfullscreen>
+        </iframe>
+        </div>
+
+</body>
+</html>
